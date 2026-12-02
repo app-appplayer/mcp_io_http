@@ -1,3 +1,9 @@
+## [0.2.2] - 2026-12-02
+
+### Changed
+- `mcp_bundle` floor raised to `^0.4.16` (expression integer literals are integers).
+- README rewritten against the published API, with links to samples, lessons and the magazine.
+
 ## [0.2.1] - 2026-05-23 - mcp_bundle 0.4.0 cascade
 
 ### Changed (cascade)
